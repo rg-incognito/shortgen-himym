@@ -194,7 +194,7 @@ def generate_yt_metadata(story, episode_name, api_key, retries=5):
     prompt = _YT_PROMPT.format(
         episode_str=ep_str,
         storyline=story['storyline_title'].replace('_', ' '),
-        summary=story['storyline_summary'],
+        summary=story.get('storyline_summary', story['storyline_title'].replace('_', ' ')),
         series_tag=story.get('series_tag', 'gang_at_maclarens'),
         score=story['score'],
     )
@@ -235,12 +235,17 @@ def analyze_transcript(segments, api_key, used_segments=None, retries=5):
         'generationConfig': {'temperature': 0.2},
     }
 
+    _REQUIRED = {'storyline_title', 'storyline_summary', 'clips', 'score'}
+
     for attempt in range(1, retries + 1):
         try:
             raw = _gemini_post(payload, api_key, timeout=120)
             raw = re.sub(r'^```(?:json)?\s*', '', raw, flags=re.MULTILINE)
             raw = re.sub(r'\s*```$', '', raw, flags=re.MULTILINE)
             story = json.loads(raw)
+            missing = _REQUIRED - story.keys()
+            if missing:
+                raise ValueError(f"Gemini response missing keys: {missing}")
             total = sum(c['end_seconds'] - c['start_seconds'] for c in story['clips'])
             story['_total_seconds'] = round(total, 1)
             return story

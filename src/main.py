@@ -98,7 +98,7 @@ def main():
         story = analyze_transcript(segments, gemini_api_key, used_segments=used_segments)
         total_sec = story.get('_total_seconds', 0)
         print(f"      Story: [{story['score']}/10] ({story.get('format', 'story_recap')}) {story['storyline_title']}  (~{total_sec:.0f}s total)")
-        print(f"      Summary: {story['storyline_summary']}")
+        print(f"      Summary: {story.get('storyline_summary', '')}")
         print(f"      {len(story['clips'])} clips:")
         for c in story['clips']:
             dur = c['end_seconds'] - c['start_seconds']
@@ -153,7 +153,7 @@ def main():
             ep_upper = episode_name.replace('_', ' ').upper()
             yt_meta = {
                 'title':          f"{story['storyline_title'].replace('_', ' ').title()} | HIMYM",
-                'description':    f"{story['storyline_summary']}\n\nHow I Met Your Mother | {ep_upper}",
+                'description':    f"{story.get('storyline_summary', story['storyline_title'].replace('_', ' ').title())}\n\nHow I Met Your Mother | {ep_upper}",
                 'tags':           'HIMYM, How I Met Your Mother, funny moments, sitcom, CBS',
                 'pinned_comment': '',
             }
