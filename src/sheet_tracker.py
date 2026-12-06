@@ -13,14 +13,13 @@ _POSTING_HEADERS  = [
     'yt_title', 'description', 'tags', 'pinned_comment',
     'status', 'scheduled_at', 'yt_url', 'created_at',
 ]
-# Fixed publish slots in UTC: 00:00 and 02:00 (7 PM / 9 PM US Eastern EST/UTC-5 —
-# North America evening prime time). We snap to the nearest upcoming slot
-# instead of publishing run-finish+buffer, because GitHub Actions' schedule
-# queue delays the 02:00 UTC trigger by ~2-3 hours on a regular basis (the
-# 00:00 trigger slips ~7-11h) — left unsnapped, that run's video was
-# landing around midnight ET instead of 9 PM ET.
-# NOTE: revert to [(23, 0), (1, 0)] when US clocks spring forward to EDT (Mar 2027).
-_PUBLISH_SLOTS_UTC = [(0, 0), (2, 0)]
+# Fixed publish slots in UTC: 23:00 and 01:00 (6 PM and 8 PM US Eastern EST/UTC-5).
+# Data shows 23:00 UTC (6 PM EST) is the channel's best-performing slot by a wide
+# margin: median 2,033 views vs 1,885 at 00:00 UTC and 1,533 at 02:00 UTC (9 PM EST
+# was consistently the weakest; both viral hits >28k were at 23:00 UTC).
+# NOTE: keep these slots year-round — 23:00 UTC stays 6 PM EST (winter) and 7 PM EDT
+# (summer), both strong. No seasonal swap needed.
+_PUBLISH_SLOTS_UTC = [(23, 0), (1, 0)]
 
 
 class SheetTracker:
