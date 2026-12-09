@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-10",
+  "current_exp": "EXP-001",
+  "exp_name": "Posting Time: 6PM+8PM EST (23:00+01:00 UTC)",
+  "days_running": 3,
+  "treatment_videos_total": 4,
+  "treatment_videos_mature": 0,
+  "control_videos_mature": 13,
+  "treatment_median": 0,
+  "control_median": 1914,
+  "lift_pct": null,
+  "sufficient_data": false,
+  "conclusion": null,
+  "action": "none",
+  "next_exp": null,
+  "summary": "EXP-001 (Posting Time: 6PM+8PM EST (23:00+01:00 UTC)): 3d running, 0 mature treatment videos. Treatment median 0 vs control 1,914 = no mature treatment data yet. Need 10 more mature videos or 4 more days.",
+  "top_video": {
+    "vid": "wIdKpSEXtvo",
+    "title": "Barney's whale story is exposed \u2014 leading to a shocking dad reveal | L",
+    "published": "2026-11-08T23:00:10Z",
+    "age_days": 30,
+    "views": 37817
+  },
+  "recent_10": [
+    {
+      "vid": "wIdKpSEXtvo",
+      "title": "Barney's whale story is exposed \u2014 leading to a shocking dad reveal | L",
+      "published": "2026-11-08T23:00:10Z",
+      "age_days": 30,
+      "views": 37817
+    },
+    {
+      "vid": "LQWE3w4INYw",
+      "title": "Lily catches Barney's fake doctor disguise \ud83d\udc68\u200d\u2695\ufe0f | Barney's Schemes S6E",
+      "published": "2026-11-15T23:00:07Z",
+      "age_days": 23,
+      "views": 31818
+    },
+    {
+      "vid": "rLbsMViKy30",
+      "title": "Barney explains his WILD 'Mermaid Theory' to Marshall \u2014it's insane | L",
+      "published": "2026-11-12T23:00:29Z",
+      "age_days": 26,
+      "views": 28237
+    },
+    {
+      "vid": "pPNMxDcz2yU",
+      "title": "Barney threatens the gang with their embarrassing secrets \u2014 everyone's",
+      "published": "2026-11-22T23:00:19Z",
+      "age_days": 16,
+      "views": 6871
+    },
+    {
+      "vid": "jj6zxj1REn4",
+      "title": "The Captain's smile is\u2026 unsettling \ud83d\ude2c | Legendary Moments S6E11",
+      "published": "2026-11-12T23:00:24Z",
+      "age_days": 26,
+      "views": 6600
+    },
+    {
+      "vid": "b0ALH8xxALc",
+      "title": "Ted & Robin's drunken makeouts... Lily's reaction is priceless \ud83d\ude02 | Rob",
+      "published": "2026-11-29T02:00:02Z",
+      "age_days": 10,
+      "views": 5318
+    },
+    {
+      "vid": "_W1cgJMnMec",
+      "title": "Barney's Dad Theory Goes WILD \u2014 It's Not What You Think! | Legendary M",
+      "published": "2026-10-28T23:00:33Z",
+      "age_days": 41,
+      "views": 5130
+    },
+    {
+      "vid": "AnoXmOxqqNo",
+      "title": "Barney rates the 'Walk of Shame' parade \u2014 his commentary is ruthless |",
+      "published": "2026-11-07T23:00:21Z",
+      "age_days": 31,
+      "views": 5109
+    },
+    {
+      "vid": "tyY3NuCvvUw",
+      "title": "Robin pushes Barney about Nora \u2014 he unleashes his inner dragon | Barne",
+      "published": "2026-11-22T23:00:06Z",
+      "age_days": 16,
+      "views": 4526
+    },
+    {
+      "vid": "tErhOyJhikg",
+      "title": "Honey reveals Barney's 'first time' lie to Marshall \u2014 he's busted! \ud83e\udd2f |",
+      "published": "2026-11-19T23:00:08Z",
+      "age_days": 19,
+      "views": 4345
+    }
+  ],
+  "top_gainers_24h": {}
+}

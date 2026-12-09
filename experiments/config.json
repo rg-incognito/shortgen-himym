@@ -1,0 +1,79 @@
+{
+  "current": "EXP-001",
+  "baseline": {
+    "note": "Nov 27-Dec 6 control period (00:00+02:00 UTC slots)",
+    "median_views_5d": 1700,
+    "avg_views_5d": 1860,
+    "sample_size": 15
+  },
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "name": "Posting Time: 6PM+8PM EST (23:00+01:00 UTC)",
+      "variable": "publish_slots",
+      "hypothesis": "Shifting first slot from 7PM to 6PM EST increases median views",
+      "started": "2026-12-07",
+      "min_videos": 10,
+      "min_days": 7,
+      "file": "src/sheet_tracker.py",
+      "revert_if_fail": "_PUBLISH_SLOTS_UTC = [(0, 0), (2, 0)]",
+      "status": "active"
+    },
+    {
+      "id": "EXP-002",
+      "name": "Robin-First Character Priority",
+      "variable": "character_priority",
+      "hypothesis": "Robin clips have highest median views — making her co-equal #1 (not Barney-first) increases average",
+      "started": null,
+      "min_videos": 10,
+      "min_days": 7,
+      "file": "src/analyzer.py",
+      "status": "queued"
+    },
+    {
+      "id": "EXP-003",
+      "name": "Hook Text: Question Format",
+      "variable": "hook_text_format",
+      "hypothesis": "Question-format hook ('COULD HE ACTUALLY PULL THIS OFF?') creates curiosity loop and improves retention vs statement",
+      "started": null,
+      "min_videos": 10,
+      "min_days": 7,
+      "file": "src/analyzer.py",
+      "status": "queued"
+    },
+    {
+      "id": "EXP-004",
+      "name": "Caption Position: Lower (Y=1300 vs Y=1150)",
+      "variable": "caption_y_pos",
+      "hypothesis": "Captions 150px lower cover fewer faces and improve average view duration",
+      "started": null,
+      "min_videos": 10,
+      "min_days": 7,
+      "file": "src/captioner.py",
+      "status": "queued"
+    },
+    {
+      "id": "EXP-005",
+      "name": "Larger Captions (font 60 vs 52)",
+      "variable": "font_size",
+      "hypothesis": "Bigger captions (60pt vs 52pt) improve readability on small screens, boosting watch-through",
+      "started": null,
+      "min_videos": 10,
+      "min_days": 7,
+      "file": "src/captioner.py",
+      "status": "queued"
+    },
+    {
+      "id": "EXP-006",
+      "name": "Title: Shorter — No Series Tag",
+      "variable": "title_format",
+      "hypothesis": "Dropping '| Barney's Schemes S6E13' from titles reduces clutter and increases CTR",
+      "started": null,
+      "min_videos": 10,
+      "min_days": 7,
+      "file": "src/analyzer.py",
+      "status": "queued"
+    }
+  ],
+  "conclusions": []
+}
