@@ -1,159 +1,158 @@
 {
   "date": "2026-12-18",
-  "current_exp": "EXP-001",
-  "exp_name": "Posting Time: 6PM+8PM EST (23:00+01:00 UTC)",
-  "days_running": 11,
-  "treatment_videos_total": 21,
-  "treatment_videos_mature": 12,
-  "control_videos_mature": 13,
-  "treatment_median": 71,
-  "control_median": 1975,
-  "lift_pct": -96.4,
-  "sufficient_data": true,
-  "conclusion": "FAILURE: -96.4% lift. Revert change.",
-  "action": "conclude_failure|start_EXP-002",
-  "next_exp": "EXP-002",
-  "summary": "EXP-001 (Posting Time: 6PM+8PM EST (23:00+01:00 UTC)): 11d running, 12 mature treatment videos. Treatment median 71 vs control 1,975 = -96.4% lift. Sufficient data. Conclusion: FAILURE: -96.4% lift. Revert change.",
+  "current_exp": "EXP-002",
+  "exp_name": "Robin-First Character Priority",
+  "days_running": 0,
+  "treatment_videos_total": 0,
+  "treatment_videos_mature": 0,
+  "control_videos_mature": 25,
+  "treatment_median": 0,
+  "control_median": 187,
+  "lift_pct": null,
+  "sufficient_data": false,
+  "conclusion": null,
+  "action": "none",
+  "next_exp": null,
+  "summary": "EXP-002 (Robin-First Character Priority): 0d running, 0 mature treatment videos. Treatment median 0 vs control 187 = no mature treatment data yet. Need 10 more mature videos or 7 more days.",
   "top_video": {
     "vid": "wIdKpSEXtvo",
-    "title": "Barney's whale story is exposed — leading to a shocking dad reveal | L",
+    "title": "Barney's whale story is exposed \u2014 leading to a shocking dad reveal | L",
     "published": "2026-11-08T23:00:10Z",
     "age_days": 39,
-    "views": 37912
+    "views": 37913
   },
   "recent_10": [
     {
       "vid": "wIdKpSEXtvo",
-      "title": "Barney's whale story is exposed — leading to a shocking dad reveal | L",
+      "title": "Barney's whale story is exposed \u2014 leading to a shocking dad reveal | L",
       "published": "2026-11-08T23:00:10Z",
       "age_days": 39,
-      "views": 37912
+      "views": 37913
     },
     {
       "vid": "LQWE3w4INYw",
-      "title": "Lily catches Barney's fake doctor disguise 👨‍⚕️ | Barney's Schemes S6E",
+      "title": "Lily catches Barney's fake doctor disguise \ud83d\udc68\u200d\u2695\ufe0f | Barney's Schemes S6E",
       "published": "2026-11-15T23:00:07Z",
       "age_days": 32,
-      "views": 31889
+      "views": 31895
     },
     {
       "vid": "rLbsMViKy30",
-      "title": "Barney explains his WILD 'Mermaid Theory' to Marshall —it's insane | L",
+      "title": "Barney explains his WILD 'Mermaid Theory' to Marshall \u2014it's insane | L",
       "published": "2026-11-12T23:00:29Z",
       "age_days": 35,
       "views": 28254
     },
     {
       "vid": "pPNMxDcz2yU",
-      "title": "Barney threatens the gang with their embarrassing secrets — everyone's",
+      "title": "Barney threatens the gang with their embarrassing secrets \u2014 everyone's",
       "published": "2026-11-22T23:00:19Z",
       "age_days": 25,
-      "views": 6915
+      "views": 6917
     },
     {
       "vid": "jj6zxj1REn4",
-      "title": "The Captain's smile is… unsettling 😬 | Legendary Moments S6E11",
+      "title": "The Captain's smile is\u2026 unsettling \ud83d\ude2c | Legendary Moments S6E11",
       "published": "2026-11-12T23:00:24Z",
       "age_days": 35,
       "views": 6667
     },
     {
       "vid": "b0ALH8xxALc",
-      "title": "Ted & Robin's drunken makeouts... Lily's reaction is priceless 😂 | Rob",
+      "title": "Ted & Robin's drunken makeouts... Lily's reaction is priceless \ud83d\ude02 | Rob",
       "published": "2026-11-29T02:00:02Z",
       "age_days": 19,
       "views": 5352
     },
     {
       "vid": "AnoXmOxqqNo",
-      "title": "Barney rates the 'Walk of Shame' parade — his commentary is ruthless |",
+      "title": "Barney rates the 'Walk of Shame' parade \u2014 his commentary is ruthless |",
       "published": "2026-11-07T23:00:21Z",
       "age_days": 40,
       "views": 5124
     },
     {
       "vid": "tyY3NuCvvUw",
-      "title": "Robin pushes Barney about Nora — he unleashes his inner dragon | Barne",
+      "title": "Robin pushes Barney about Nora \u2014 he unleashes his inner dragon | Barne",
       "published": "2026-11-22T23:00:06Z",
       "age_days": 25,
-      "views": 4680
+      "views": 4685
     },
     {
       "vid": "tErhOyJhikg",
-      "title": "Honey reveals Barney's 'first time' lie to Marshall — he's busted! 🤯 |",
+      "title": "Honey reveals Barney's 'first time' lie to Marshall \u2014 he's busted! \ud83e\udd2f |",
       "published": "2026-11-19T23:00:08Z",
       "age_days": 28,
-      "views": 4406
+      "views": 4410
     },
     {
       "vid": "-0uKR2v5NiU",
-      "title": "Barney tests the Blitz curse — it still works | Legendary Moments S6E1",
+      "title": "Barney tests the Blitz curse \u2014 it still works | Legendary Moments S6E1",
       "published": "2026-11-11T23:00:32Z",
       "age_days": 36,
-      "views": 4197
+      "views": 4199
     }
   ],
   "top_gainers_24h": {
-    "Xhr01dVC79o": {
-      "title": "Barney's holiday message is a 'gift' you won't forget — 🍑 | Legendary ",
-      "views_gained_24h": 1469,
-      "total_views": 1469,
-      "published": "2026-11-14T23:00:08Z"
-    },
-    "3v2VEpyJM60": {
-      "title": "Barney refuses to wait for the baby gender reveal —he goes rogue | Leg",
-      "views_gained_24h": 1291,
-      "total_views": 1291,
-      "published": "2026-12-16T23:00:10Z"
-    },
     "nXdEfbb99hc": {
-      "title": "Barney realizes his new girlfriend is his mother —right in the middle ",
-      "views_gained_24h": 1277,
-      "total_views": 1277,
+      "title": "Barney realizes his new girlfriend is his mother \u2014right in the middle ",
+      "views_gained_24h": 1328,
+      "total_views": 1328,
       "published": "2026-12-17T23:00:38Z"
     },
+    "3v2VEpyJM60": {
+      "title": "Barney refuses to wait for the baby gender reveal \u2014he goes rogue | Leg",
+      "views_gained_24h": 1295,
+      "total_views": 1295,
+      "published": "2026-12-16T23:00:10Z"
+    },
     "3HqH7p7w7so": {
-      "title": "Ted's new date has a bizarre engagement history —with a kitchen applia",
+      "title": "Ted's new date has a bizarre engagement history \u2014with a kitchen applia",
       "views_gained_24h": 1148,
       "total_views": 1148,
       "published": "2026-12-16T01:00:32Z"
     },
     "OVB8AnNOxuI": {
-      "title": "The gang does background checks on a date —she was engaged to a mini-f",
-      "views_gained_24h": 1125,
-      "total_views": 1125,
+      "title": "The gang does background checks on a date \u2014she was engaged to a mini-f",
+      "views_gained_24h": 1129,
+      "total_views": 1129,
       "published": "2026-12-15T23:00:01Z"
     },
     "Hk5SUb6ltGE": {
       "title": "Marshall's dad's last words were mundane... until the truth came out |",
-      "views_gained_24h": 149,
-      "total_views": 2853,
+      "views_gained_24h": 338,
+      "total_views": 2863,
       "published": "2026-11-16T23:00:33Z"
-    },
-    "rMJaVmEjkLU": {
-      "title": "Barney calculates his girlfriend's real age —it's terrifyingly accurat",
-      "views_gained_24h": 124,
-      "total_views": 124,
-      "published": "2026-12-15T01:00:01Z"
     },
     "RC3WQLlv8G0": {
       "title": "Barney tries to deny his crush on Nora... but Lily and Robin see throu",
-      "views_gained_24h": 89,
-      "total_views": 2361,
+      "views_gained_24h": 198,
+      "total_views": 2369,
       "published": "2026-11-21T23:00:23Z"
     },
-    "6CvRBKHBM2Y": {
-      "title": "Barney drops some truth bombs on Ted about life's choices 🤯 | Legendar",
-      "views_gained_24h": 78,
-      "total_views": 3564,
-      "published": "2026-12-01T00:00:21Z"
+    "KPVoV5mVguo": {
+      "title": "Marshall realizes why he didn't actually get sick \u2014Marshall & Lily S6E",
+      "views_gained_24h": 191,
+      "total_views": 547,
+      "published": "2026-12-03T00:00:02Z"
     },
     "baqILzIRQOs": {
-      "title": "Ted runs into Victoria after six years —she's engaged | Ted's Disaster",
-      "views_gained_24h": 77,
-      "total_views": 185,
+      "title": "Ted runs into Victoria after six years \u2014she's engaged | Ted's Disaster",
+      "views_gained_24h": 187,
+      "total_views": 187,
       "published": "2026-12-12T01:00:02Z"
+    },
+    "6CvRBKHBM2Y": {
+      "title": "Barney drops some truth bombs on Ted about life's choices \ud83e\udd2f | Legendar",
+      "views_gained_24h": 169,
+      "total_views": 3577,
+      "published": "2026-12-01T00:00:21Z"
+    },
+    "N_gA7cA7gcA": {
+      "title": "Barney runs into Nora and locks in \u2014Challenge Accepted | Barney's Sche",
+      "views_gained_24h": 163,
+      "total_views": 274,
+      "published": "2026-12-07T23:00:17Z"
     }
-  },
-  "cron_action_taken": "conclude_failure: EXP-001 reverted _PUBLISH_SLOTS_UTC to [(0,0),(2,0)] in src/sheet_tracker.py. Treatment median 71 vs control 1,975 (-96.4% lift, 12 mature videos, 11 days). Started EXP-002: swapped Robin before Barney in CHARACTER PRIORITY section of src/analyzer.py. Updated experiments/config.json: EXP-001 → concluded_failure, EXP-002 → active (started 2026-12-18)."
+  }
 }
