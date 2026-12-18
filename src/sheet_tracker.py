@@ -19,7 +19,7 @@ _POSTING_HEADERS  = [
 # was consistently the weakest; both viral hits >28k were at 23:00 UTC).
 # NOTE: keep these slots year-round — 23:00 UTC stays 6 PM EST (winter) and 7 PM EDT
 # (summer), both strong. No seasonal swap needed.
-_PUBLISH_SLOTS_UTC = [(23, 0), (1, 0)]
+_PUBLISH_SLOTS_UTC = [(0, 0), (2, 0)]
 
 
 class SheetTracker:

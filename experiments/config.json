@@ -1,5 +1,5 @@
 {
-  "current": "EXP-001",
+  "current": "EXP-002",
   "baseline": {
     "note": "Nov 27-Dec 6 control period (00:00+02:00 UTC slots)",
     "median_views_5d": 1700,
@@ -17,18 +17,18 @@
       "min_days": 7,
       "file": "src/sheet_tracker.py",
       "revert_if_fail": "_PUBLISH_SLOTS_UTC = [(0, 0), (2, 0)]",
-      "status": "active"
+      "status": "concluded_failure"
     },
     {
       "id": "EXP-002",
       "name": "Robin-First Character Priority",
       "variable": "character_priority",
       "hypothesis": "Robin clips have highest median views — making her co-equal #1 (not Barney-first) increases average",
-      "started": null,
+      "started": "2026-12-18",
       "min_videos": 10,
       "min_days": 7,
       "file": "src/analyzer.py",
-      "status": "queued"
+      "status": "active"
     },
     {
       "id": "EXP-003",
@@ -75,5 +75,17 @@
       "status": "queued"
     }
   ],
-  "conclusions": []
+  "conclusions": [
+    {
+      "id": "EXP-001",
+      "result": "failure",
+      "lift_pct": -96.4,
+      "treatment_median": 71,
+      "control_median": 1975,
+      "treatment_videos_mature": 12,
+      "days_ran": 11,
+      "concluded": "2026-12-18",
+      "note": "Shifting to 6PM+8PM EST (23:00+01:00 UTC) showed -96.4% lift vs control. Treatment videos averaged only 71 median views vs 1,975 control. Reverted to 00:00+02:00 UTC slots."
+    }
+  ]
 }
