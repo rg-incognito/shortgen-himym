@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "current_exp": "EXP-002",
   "exp_name": "Robin-First Character Priority",
-  "days_running": 3,
-  "treatment_videos_total": 6,
+  "days_running": 4,
+  "treatment_videos_total": 8,
   "treatment_videos_mature": 0,
-  "control_videos_mature": 31,
+  "control_videos_mature": 33,
   "treatment_median": 0,
-  "control_median": 176,
+  "control_median": 178,
   "lift_pct": null,
   "sufficient_data": false,
   "conclusion": null,
   "action": "none",
   "next_exp": null,
-  "summary": "EXP-002 (Robin-First Character Priority): 3d running, 0 mature treatment videos. Treatment median 0 vs control 176 = no mature treatment data yet. Need 10 more mature videos or 4 more days.",
+  "summary": "EXP-002 (Robin-First Character Priority): 4d running, 0 mature treatment videos. Treatment median 0 vs control 178 = no mature treatment data yet. Need 10 more mature videos or 3 more days.",
   "top_video": {
     "vid": "wIdKpSEXtvo",
     "title": "Barney's whale story is exposed \u2014 leading to a shocking dad reveal | L",
     "published": "2026-11-08T23:00:10Z",
-    "age_days": 42,
-    "views": 37934
+    "age_days": 43,
+    "views": 37937
   },
   "recent_10": [
     {
       "vid": "wIdKpSEXtvo",
       "title": "Barney's whale story is exposed \u2014 leading to a shocking dad reveal | L",
       "published": "2026-11-08T23:00:10Z",
-      "age_days": 42,
-      "views": 37934
+      "age_days": 43,
+      "views": 37937
     },
     {
       "vid": "LQWE3w4INYw",
       "title": "Lily catches Barney's fake doctor disguise \ud83d\udc68\u200d\u2695\ufe0f | Barney's Schemes S6E",
       "published": "2026-11-15T23:00:07Z",
-      "age_days": 35,
-      "views": 31916
+      "age_days": 36,
+      "views": 31922
     },
     {
       "vid": "rLbsMViKy30",
       "title": "Barney explains his WILD 'Mermaid Theory' to Marshall \u2014it's insane | L",
       "published": "2026-11-12T23:00:29Z",
-      "age_days": 38,
-      "views": 28257
+      "age_days": 39,
+      "views": 28260
+    },
+    {
+      "vid": "JbBncJ8wsj8",
+      "title": "Barney pays the ultimate price to lose the ducky tie \u2014then instantly r",
+      "published": "2026-12-22T00:00:02Z",
+      "age_days": 0,
+      "views": 7436
     },
     {
       "vid": "pPNMxDcz2yU",
       "title": "Barney threatens the gang with their embarrassing secrets \u2014 everyone's",
       "published": "2026-11-22T23:00:19Z",
-      "age_days": 28,
-      "views": 6937
+      "age_days": 29,
+      "views": 6951
     },
     {
       "vid": "jj6zxj1REn4",
       "title": "The Captain's smile is\u2026 unsettling \ud83d\ude2c | Legendary Moments S6E11",
       "published": "2026-11-12T23:00:24Z",
-      "age_days": 38,
-      "views": 6684
+      "age_days": 39,
+      "views": 6687
     },
     {
       "vid": "b0ALH8xxALc",
       "title": "Ted & Robin's drunken makeouts... Lily's reaction is priceless \ud83d\ude02 | Rob",
       "published": "2026-11-29T02:00:02Z",
-      "age_days": 22,
-      "views": 5385
+      "age_days": 23,
+      "views": 5387
     },
     {
       "vid": "AnoXmOxqqNo",
       "title": "Barney rates the 'Walk of Shame' parade \u2014 his commentary is ruthless |",
       "published": "2026-11-07T23:00:21Z",
-      "age_days": 43,
+      "age_days": 44,
       "views": 5125
     },
     {
       "vid": "tyY3NuCvvUw",
       "title": "Robin pushes Barney about Nora \u2014 he unleashes his inner dragon | Barne",
       "published": "2026-11-22T23:00:06Z",
-      "age_days": 28,
-      "views": 4720
+      "age_days": 29,
+      "views": 4734
     },
     {
       "vid": "tErhOyJhikg",
       "title": "Honey reveals Barney's 'first time' lie to Marshall \u2014 he's busted! \ud83e\udd2f |",
       "published": "2026-11-19T23:00:08Z",
-      "age_days": 31,
-      "views": 4424
-    },
-    {
-      "vid": "-0uKR2v5NiU",
-      "title": "Barney tests the Blitz curse \u2014 it still works | Legendary Moments S6E1",
-      "published": "2026-11-11T23:00:32Z",
-      "age_days": 39,
-      "views": 4227
+      "age_days": 32,
+      "views": 4425
     }
   ],
   "top_gainers_24h": {
-    "7FbzhjtW_14": {
-      "title": "Barney finds out he's connected to the North \u2014it shatters his entire i",
-      "views_gained_24h": 2773,
-      "total_views": 4102,
-      "published": "2026-12-20T00:00:24Z"
+    "JbBncJ8wsj8": {
+      "title": "Barney pays the ultimate price to lose the ducky tie \u2014then instantly r",
+      "views_gained_24h": 7436,
+      "total_views": 7436,
+      "published": "2026-12-22T00:00:02Z"
+    },
+    "Q9MjgGb8oFM": {
+      "title": "Robin confesses she cheated \u2014Kevin's reaction is shockingly mature | L",
+      "views_gained_24h": 1048,
+      "total_views": 1048,
+      "published": "2026-12-22T02:00:13Z"
     },
     "LI5WyhZ81P4": {
       "title": "Barney finally gets the ducky tie off \u2014at a painful price | Slap Bet S",
-      "views_gained_24h": 1520,
-      "total_views": 1520,
+      "views_gained_24h": 639,
+      "total_views": 2159,
       "published": "2026-12-21T00:00:21Z"
-    },
-    "uL4V-DPaKZU": {
-      "title": "Barney tries to trick Robin with Canadian whiskey \u2014it hurts | Barney's",
-      "views_gained_24h": 820,
-      "total_views": 1635,
-      "published": "2026-12-20T02:00:00Z"
-    },
-    "nXdEfbb99hc": {
-      "title": "Barney realizes his new girlfriend is his mother \u2014right in the middle ",
-      "views_gained_24h": 87,
-      "total_views": 3451,
-      "published": "2026-12-17T23:00:38Z"
     },
     "fKEFlXzKGU0": {
       "title": "Marshall's insurance gap causes hurricane bathroom paranoia \u2014Marshall ",
-      "views_gained_24h": 48,
-      "total_views": 48,
+      "views_gained_24h": 55,
+      "total_views": 103,
       "published": "2026-12-21T02:00:26Z"
     },
-    "NRJ4AEm7eYg": {
-      "title": "Barney tries the 'little boy' pickup line \u2014 it actually works? \ud83e\udd14 | Bar",
-      "views_gained_24h": 36,
-      "total_views": 2111,
-      "published": "2026-11-05T23:00:36Z"
+    "7FbzhjtW_14": {
+      "title": "Barney finds out he's connected to the North \u2014it shatters his entire i",
+      "views_gained_24h": 49,
+      "total_views": 4151,
+      "published": "2026-12-20T00:00:24Z"
     },
     "DVfWdNmkehw": {
       "title": "Barney forces Ted to drink Canadian whiskey \u2014and mocks him with slurs ",
-      "views_gained_24h": 29,
-      "total_views": 1103,
+      "views_gained_24h": 32,
+      "total_views": 1135,
       "published": "2026-12-19T01:00:27Z"
-    },
-    "3v2VEpyJM60": {
-      "title": "Barney refuses to wait for the baby gender reveal \u2014he goes rogue | Leg",
-      "views_gained_24h": 25,
-      "total_views": 1354,
-      "published": "2026-12-16T23:00:10Z"
-    },
-    "TFcoNcSpDbM": {
-      "title": "Barney admits he's broken \u2014 his dad's advice hit hard | Legendary Mome",
-      "views_gained_24h": 24,
-      "total_views": 2267,
-      "published": "2026-11-28T00:00:15Z"
     },
     "Hk5SUb6ltGE": {
       "title": "Marshall's dad's last words were mundane... until the truth came out |",
-      "views_gained_24h": 24,
-      "total_views": 2940,
+      "views_gained_24h": 19,
+      "total_views": 2959,
       "published": "2026-11-16T23:00:33Z"
+    },
+    "uL4V-DPaKZU": {
+      "title": "Barney tries to trick Robin with Canadian whiskey \u2014it hurts | Barney's",
+      "views_gained_24h": 15,
+      "total_views": 1650,
+      "published": "2026-12-20T02:00:00Z"
+    },
+    "baqILzIRQOs": {
+      "title": "Ted runs into Victoria after six years \u2014she's engaged | Ted's Disaster",
+      "views_gained_24h": 15,
+      "total_views": 216,
+      "published": "2026-12-12T01:00:02Z"
+    },
+    "pPNMxDcz2yU": {
+      "title": "Barney threatens the gang with their embarrassing secrets \u2014 everyone's",
+      "views_gained_24h": 14,
+      "total_views": 6951,
+      "published": "2026-11-22T23:00:19Z"
     }
   }
 }
