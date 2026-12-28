@@ -47,7 +47,7 @@ def create_story_short(video_path, story, output_dir, episode_name,
     timestamps are provided, then mixes in a background music bed.
     """
     from reframer import reframe_clip
-    from captioner import burn_captions, mix_background_music
+    from captioner import burn_captions
 
     clips = story['clips']
     title = story['storyline_title']
@@ -87,9 +87,7 @@ def create_story_short(video_path, story, output_dir, episode_name,
             os.rename(merged_path, captioned_path)
 
         out_path = os.path.join(output_dir, f"{episode_name}_{title}_s{score}.mp4")
-        story['music_credit'] = mix_background_music(captioned_path, out_path,
-                                                     mood=story.get('music_mood') or 'upbeat')
-        os.unlink(captioned_path)
+        os.rename(captioned_path, out_path)
 
         return out_path
 
