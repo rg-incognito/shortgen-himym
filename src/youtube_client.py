@@ -136,6 +136,7 @@ def upload_scheduled(video_path, title, description, tags_str, publish_at_iso):
             'publishAt':              publish_at_iso,
             'selfDeclaredMadeForKids': False,
             'madeForKids':             False,
+            'publicStatsViewable':     False,
         },
     }
 
