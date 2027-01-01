@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "current_exp": "EXP-002",
   "exp_name": "Robin-First Character Priority",
-  "days_running": 13,
-  "treatment_videos_total": 26,
-  "treatment_videos_mature": 16,
+  "days_running": 14,
+  "treatment_videos_total": 28,
+  "treatment_videos_mature": 18,
   "control_videos_mature": 34,
-  "treatment_median": 1180,
-  "control_median": 209,
-  "lift_pct": 464.6,
+  "treatment_median": 1185,
+  "control_median": 214,
+  "lift_pct": 453.7,
   "sufficient_data": true,
-  "conclusion": "SUCCESS: +464.6% lift. Keep change.",
+  "conclusion": "SUCCESS: +453.7% lift. Keep change.",
   "action": "conclude_success|start_EXP-003",
   "next_exp": "EXP-003",
-  "summary": "EXP-002 (Robin-First Character Priority): 13d running, 16 mature treatment videos. Treatment median 1,180 vs control 209 = +464.6% lift. Sufficient data. Conclusion: SUCCESS: +464.6% lift. Keep change.",
+  "summary": "EXP-002 (Robin-First Character Priority): 14d running, 18 mature treatment videos. Treatment median 1,185 vs control 214 = +453.7% lift. Sufficient data. Conclusion: SUCCESS: +453.7% lift. Keep change.",
   "top_video": {
     "vid": "LQWE3w4INYw",
     "title": "Lily catches Barney's fake doctor disguise \ud83d\udc68\u200d\u2695\ufe0f | Barney's Schemes S6E",
     "published": "2026-11-15T23:00:07Z",
-    "age_days": 45,
-    "views": 31965
+    "age_days": 46,
+    "views": 31967
   },
   "recent_10": [
     {
       "vid": "LQWE3w4INYw",
       "title": "Lily catches Barney's fake doctor disguise \ud83d\udc68\u200d\u2695\ufe0f | Barney's Schemes S6E",
       "published": "2026-11-15T23:00:07Z",
-      "age_days": 45,
-      "views": 31965
+      "age_days": 46,
+      "views": 31967
     },
     {
       "vid": "rLbsMViKy30",
       "title": "Barney explains his WILD 'Mermaid Theory' to Marshall \u2014it's insane | L",
       "published": "2026-11-12T23:00:29Z",
-      "age_days": 48,
-      "views": 28260
+      "age_days": 49,
+      "views": 28261
     },
     {
       "vid": "JbBncJ8wsj8",
       "title": "Barney pays the ultimate price to lose the ducky tie \u2014then instantly r",
       "published": "2026-12-22T00:00:02Z",
-      "age_days": 9,
-      "views": 19451
+      "age_days": 10,
+      "views": 19456
     },
     {
       "vid": "pPNMxDcz2yU",
       "title": "Barney threatens the gang with their embarrassing secrets \u2014 everyone's",
       "published": "2026-11-22T23:00:19Z",
-      "age_days": 38,
-      "views": 6979
+      "age_days": 39,
+      "views": 6980
     },
     {
       "vid": "jj6zxj1REn4",
       "title": "The Captain's smile is\u2026 unsettling \ud83d\ude2c | Legendary Moments S6E11",
       "published": "2026-11-12T23:00:24Z",
-      "age_days": 48,
-      "views": 6725
+      "age_days": 49,
+      "views": 6738
     },
     {
       "vid": "b0ALH8xxALc",
       "title": "Ted & Robin's drunken makeouts... Lily's reaction is priceless \ud83d\ude02 | Rob",
       "published": "2026-11-29T02:00:02Z",
-      "age_days": 32,
-      "views": 5414
+      "age_days": 33,
+      "views": 5417
     },
     {
       "vid": "tyY3NuCvvUw",
       "title": "Robin pushes Barney about Nora \u2014 he unleashes his inner dragon | Barne",
       "published": "2026-11-22T23:00:06Z",
-      "age_days": 38,
-      "views": 4779
+      "age_days": 39,
+      "views": 4781
     },
     {
       "vid": "tErhOyJhikg",
       "title": "Honey reveals Barney's 'first time' lie to Marshall \u2014 he's busted! \ud83e\udd2f |",
       "published": "2026-11-19T23:00:08Z",
-      "age_days": 41,
+      "age_days": 42,
       "views": 4439
     },
     {
       "vid": "-0uKR2v5NiU",
       "title": "Barney tests the Blitz curse \u2014 it still works | Legendary Moments S6E1",
       "published": "2026-11-11T23:00:32Z",
-      "age_days": 49,
+      "age_days": 50,
       "views": 4249
     },
     {
       "vid": "7FbzhjtW_14",
       "title": "Barney finds out he's connected to the North \u2014it shatters his entire i",
       "published": "2026-12-20T00:00:24Z",
-      "age_days": 11,
-      "views": 4214
+      "age_days": 12,
+      "views": 4222
     }
   ],
   "top_gainers_24h": {
-    "JbBncJ8wsj8": {
-      "title": "Barney pays the ultimate price to lose the ducky tie \u2014then instantly r",
-      "views_gained_24h": 42,
-      "total_views": 19451,
-      "published": "2026-12-22T00:00:02Z"
-    },
     "3A84hgaBKTE": {
       "title": "Ted and Barney name the Long Island drunk train \u2014and it gets wild | Ba",
-      "views_gained_24h": 30,
-      "total_views": 30,
+      "views_gained_24h": 60,
+      "total_views": 90,
       "published": "2026-12-31T02:00:32Z"
     },
-    "q8KhXF_n-bQ": {
-      "title": "Ted and Barney pitch their terrible bar concept \u2014complete with theme s",
-      "views_gained_24h": 26,
-      "total_views": 1075,
-      "published": "2026-12-27T00:00:05Z"
-    },
-    "U80EYdj6mJo": {
-      "title": "Lily's dad unveils his housewarming plan \u2014it involves 10,000 bees | Th",
-      "views_gained_24h": 25,
-      "total_views": 61,
-      "published": "2026-12-30T00:00:37Z"
+    "rA8lLdgLQCs": {
+      "title": "Barney boards the drunk train \u2014and falls completely in love | Legendar",
+      "views_gained_24h": 44,
+      "total_views": 44,
+      "published": "2027-01-01T00:00:21Z"
     },
     "pr4oGETCI-o": {
       "title": "Ted and Barney pitch their terrible bar concept \u2014people actually liste",
-      "views_gained_24h": 18,
-      "total_views": 1270,
+      "views_gained_24h": 43,
+      "total_views": 1313,
       "published": "2026-12-27T02:00:05Z"
     },
-    "baqILzIRQOs": {
-      "title": "Ted runs into Victoria after six years \u2014she's engaged | Ted's Disaster",
-      "views_gained_24h": 17,
-      "total_views": 301,
-      "published": "2026-12-12T01:00:02Z"
-    },
-    "KPVoV5mVguo": {
-      "title": "Marshall realizes why he didn't actually get sick \u2014Marshall & Lily S6E",
-      "views_gained_24h": 17,
-      "total_views": 675,
-      "published": "2026-12-03T00:00:02Z"
-    },
-    "TFcoNcSpDbM": {
-      "title": "Barney admits he's broken \u2014 his dad's advice hit hard | Legendary Mome",
-      "views_gained_24h": 16,
-      "total_views": 2527,
-      "published": "2026-11-28T00:00:15Z"
-    },
-    "eiVY_EJ6b_s": {
-      "title": "Ted gets trapped in the early relationship chicken phase \u2014nobody dares",
-      "views_gained_24h": 15,
-      "total_views": 963,
-      "published": "2026-12-29T00:00:22Z"
+    "sF7X82enDv4": {
+      "title": "Robin's shocking response to Kevin's proposal... \ud83d\udc8d | Legendary Moments",
+      "views_gained_24h": 33,
+      "total_views": 33,
+      "published": "2027-01-01T02:00:18Z"
     },
     "Hk5SUb6ltGE": {
       "title": "Marshall's dad's last words were mundane... until the truth came out |",
-      "views_gained_24h": 15,
-      "total_views": 3168,
+      "views_gained_24h": 20,
+      "total_views": 3188,
       "published": "2026-11-16T23:00:33Z"
+    },
+    "DJAAkBYgdmU": {
+      "title": "Marshall sees Robin as a mermaid... until a gross twist saves them \ud83e\udd22 |",
+      "views_gained_24h": 19,
+      "total_views": 2892,
+      "published": "2026-11-12T23:00:01Z"
+    },
+    "TFcoNcSpDbM": {
+      "title": "Barney admits he's broken \u2014 his dad's advice hit hard | Legendary Mome",
+      "views_gained_24h": 17,
+      "total_views": 2544,
+      "published": "2026-11-28T00:00:15Z"
+    },
+    "ScqssjJgOXU": {
+      "title": "Barney and Ted show up with a baby \u2014named Hurricane Stinson-Mosby | Le",
+      "views_gained_24h": 14,
+      "total_views": 1579,
+      "published": "2026-12-25T00:00:39Z"
+    },
+    "nXdEfbb99hc": {
+      "title": "Barney realizes his new girlfriend is his mother \u2014right in the middle ",
+      "views_gained_24h": 14,
+      "total_views": 3590,
+      "published": "2026-12-17T23:00:38Z"
+    },
+    "6CvRBKHBM2Y": {
+      "title": "Barney drops some truth bombs on Ted about life's choices \ud83e\udd2f | Legendar",
+      "views_gained_24h": 13,
+      "total_views": 3679,
+      "published": "2026-12-01T00:00:21Z"
     }
   }
 }
